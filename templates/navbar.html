@@ -12,7 +12,7 @@
                     
                     <!--page is in demo mode after deployment logic will be made here-->
                     {% if user.is_authenticated  %}
-                        <li><a href="{% url 'customer' pk=current.id %}">Customer</a></li>
+                        <li><a href="{% url 'customer' pk=user.id %}">Customer</a></li>
                     {% else  %} 
                         <li><a class="scroll" href="#login">Login</a></li>
                     {% endif %}
@@ -32,7 +32,7 @@
             <a class="close">&times;</a>
             <div class="overlay__content">
                 {% if user.is_authenticated  %}
-                <li><a href="{% url 'customer' pk=current.id %}">Customer</a></li>
+                <li><a href="{% url 'customer' pk=user.id %}">Customer</a></li>
                 {% else  %} 
                 <li><a href="">Login</a></li>
                 {% endif %}
